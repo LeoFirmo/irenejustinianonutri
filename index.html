@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Dra. Irene Justiniano | PhD em Nutrição | Belo Horizonte - MG</title>
+    <meta name="description"
+        content="Dra. Irene Justiniano - PhD em Saúde e Nutrição. Especialista USP. Ciência aplicada ao emagrecimento, performance e saúde da mulher. Atendimento presencial (BH) e on-line.">
+    <meta name="keywords"
+        content="Nutricionista, Nutricionista Belo Horizonte, Emagrecimento, Hipertrofia, Saúde da Mulher, Nutrição Esportiva, PhD em Nutrição, USP, UFMG, UFOP, Irene Justiniano, Santa Efigênia, Nutrição Clínica, Online">
+    <meta name="author" content="Dra. Irene Justiniano">
+    <meta name="robots" content="index, follow">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config for Custom Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#eefcf4', // soft green
+                            DEFAULT: '#10b981', // emerald 500
+                            dark: '#047857', // emerald 700
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Imagem de fallback caso haja erro de carregamento */
+        img {
+            text-indent: -10000px;
+        }
+
+        img.error {
+            content: url('https://placehold.co/800x600/eefcf4/10b981?text=Dra.+Irene+Justiniano');
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-brand selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 z-50">
+                    <span class="font-semibold text-xl text-gray-900 tracking-tight">Dra. Irene Justiniano</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-brand font-medium transition-colors">Início</a>
+                    <a href="#sobre" class="text-gray-600 hover:text-brand font-medium transition-colors">O Método</a>
+                    <a href="#sobre-mim" class="text-gray-600 hover:text-brand font-medium transition-colors">Sobre Mim</a>
+                    <a href="#depoimentos"
+                        class="text-gray-600 hover:text-brand font-medium transition-colors">Depoimentos</a>
+                    <a href="#localizacao"
+                        class="text-gray-600 hover:text-brand font-medium transition-colors">Localização</a>
+                </nav>
+
+                <!-- CTA Button (Desktop) -->
+                <div class="hidden md:flex">
+                    <a href="https://wa.me/5531984415354?text=Olá! Gostaria de saber mais sobre as consultas com a Dra. Irene."
+                        target="_blank"
+                        class="bg-brand hover:bg-brand-dark text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                        Agendar Consulta
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex md:hidden z-50">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand focus:outline-none p-2">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path id="mobile-menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-xl pb-6 pt-4 px-6 flex-col space-y-5 md:hidden">
+            <a href="#inicio" class="mobile-link block text-lg text-gray-800 font-medium hover:text-brand">Início</a>
+            <a href="#sobre" class="mobile-link block text-lg text-gray-800 font-medium hover:text-brand">O Método</a>
+            <a href="#sobre-mim" class="mobile-link block text-lg text-gray-800 font-medium hover:text-brand">Sobre Mim</a>
+            <a href="#depoimentos" class="mobile-link block text-lg text-gray-800 font-medium hover:text-brand">Depoimentos</a>
+            <a href="#localizacao" class="mobile-link block text-lg text-gray-800 font-medium hover:text-brand">Localização</a>
+            <div class="pt-4 border-t border-gray-100">
+                <a href="https://wa.me/5531984415354?text=Olá! Gostaria de saber mais sobre as consultas com a Dra. Irene."
+                    target="_blank"
+                    class="block text-center bg-brand hover:bg-brand-dark text-white px-6 py-3 rounded-full font-bold shadow-md">
+                    Agendar Consulta
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-28 pb-16 md:pt-36 md:pb-24 bg-brand-light/50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+
+                <!-- Text Content -->
+                <div class="w-full md:w-1/2 space-y-6 text-center md:text-left">
+                    <span
+                        class="inline-block py-1 px-3 rounded-full bg-brand/10 text-brand-dark font-semibold text-sm tracking-wide">
+                        PhD em Saúde e Nutrição • CRN 29962
+                    </span>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
+                        Ciência aplicada ao <span class="text-brand">emagrecimento e saúde.</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 leading-relaxed md:pr-12">
+                        Foco em emagrecimento, performance e saúde da mulher. Um planejamento 100% personalizado e adaptado à sua rotina, sem terrorismo nutricional.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                        <a href="https://wa.me/5531984415354?text=Olá! Gostaria de agendar uma consulta."
+                            target="_blank"
+                            class="bg-brand hover:bg-brand-dark text-white px-8 py-3.5 rounded-full font-semibold text-lg transition-all shadow-lg hover:shadow-xl text-center">
+                            Agendar Atendimento
+                        </a>
+                        <a href="#sobre"
+                            class="bg-white hover:bg-gray-50 text-brand-dark border-2 border-brand-dark/20 px-8 py-3.5 rounded-full font-semibold text-lg transition-all text-center">
+                            Conhecer o Método
+                        </a>
+                    </div>
+                    <div
+                        class="pt-4 flex items-center justify-center md:justify-start gap-4 text-gray-500 font-medium text-sm">
+                        <div class="flex -space-x-2">
+                            <span
+                                class="w-8 h-8 rounded-full bg-yellow-400 flex items-center justify-center text-white border-2 border-white shadow-sm">⭐</span>
+                            <span
+                                class="w-8 h-8 rounded-full bg-brand flex items-center justify-center text-white border-2 border-white shadow-sm">💚</span>
+                        </div>
+                        <span>Avaliação <strong>5.0</strong> no Google Meu Negócio</span>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="w-full md:w-1/2 flex justify-center relative mt-8 md:mt-0">
+                    <!-- Blob Background (Decorative) -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-tr from-brand-light to-brand/30 rounded-full blur-3xl opacity-60">
+                    </div>
+
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEDrUCfvvqcN74_Whuo_7JZbbRbETXn0fyGJGlMVsmBjYFnVYdZizgnSiI3MIaPO0sMARm0NDnWf2hg7bByQG69PQkqZhehgi8p6Xbz46EENub07Bj6i7cbwK7TjVRrieBNHE6MtQIcvpU=w1200-h800-k-no"
+                        alt="Dra. Irene Justiniano"
+                        class="relative z-10 w-64 h-64 md:w-96 md:h-96 object-cover object-top rounded-full border-8 border-white shadow-2xl"
+                        onerror="this.classList.add('error');">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre/Método Section -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Um planejamento para a <span
+                        class="text-brand">sua realidade</span></h2>
+                <p class="text-gray-600 text-lg">Acredito em resultados consistentes sem sofrimento. O objetivo é criar hábitos que você consiga manter, respeitando seus gostos e sua rotina.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-14 h-14 bg-brand/10 text-brand rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Ciência na Prática</h3>
+                    <p class="text-gray-600 leading-relaxed">Meu compromisso é te ajudar a conquistar seus objetivos com estratégias 100% baseadas em ciência, sem modismos e sem terrorismo.</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-14 h-14 bg-brand/10 text-brand rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Comida de Verdade</h3>
+                    <p class="text-gray-600 leading-relaxed">Nenhum alimento mirabolante ou caro demais. Construímos juntos um cardápio com ingredientes acessíveis e fáceis de encontrar.</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-14 h-14 bg-brand/10 text-brand rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Atendimento Acolhedor</h3>
+                    <p class="text-gray-600 leading-relaxed">Mais do que prescrever, eu te ouço. Entender sua história e sua rotina nos mínimos detalhes é o segredo para gerar resultados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mim Section -->
+    <section id="sobre-mim" class="py-20 bg-gray-50 border-t border-gray-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                
+                <!-- Coluna de Texto -->
+                <div class="w-full lg:w-1/2 space-y-6">
+                    <div class="inline-flex items-center gap-2">
+                        <span class="w-8 h-0.5 bg-brand"></span>
+                        <span class="text-brand font-bold tracking-wider uppercase text-sm">Sobre Mim</span>
+                    </div>
+                    
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
+                        Muito prazer, sou a <span class="text-brand">Dra. Irene Justiniano</span>
+                    </h2>
+                    
+                    <div class="space-y-4 text-lg text-gray-600 leading-relaxed">
+                        <p>
+                            Sou nutricionista graduada pela <strong>UFMG</strong>, especialista em Nutrição Esportiva e Obesidade pela <strong>USP</strong>, e mestre e doutora (PhD) em Saúde e Nutrição pela <strong>UFOP</strong>. Além da prática clínica, atuo também como pesquisadora na USP.
+                        </p>
+                        <p>
+                            Meu atendimento é voltado para pacientes que buscam <strong class="text-gray-900 font-semibold">emagrecimento, hipertrofia, saúde e desempenho</strong>.
+                        </p>
+                        <p>
+                            Meu compromisso é te ajudar a conquistar seus objetivos com um plano alimentar 100% personalizado, baseado na mais atual evidência científica e totalmente adaptado à sua rotina. Vamos trabalhar juntos para transformar sua saúde?
+                        </p>
+                    </div>
+
+                    <div class="pt-6 grid grid-cols-2 gap-6 border-t border-gray-200">
+                        <div>
+                            <p class="text-3xl font-black text-brand mb-1">PhD</p>
+                            <p class="text-sm text-gray-500 font-medium">Em Saúde e Nutrição, aliando ciência à prática</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-black text-brand mb-1">Nota 5.0</p>
+                            <p class="text-sm text-gray-500 font-medium">Avaliação máxima pelos pacientes no Google</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna de Imagem Única com Destaque -->
+                <div class="w-full lg:w-1/2 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Decoração de fundo -->
+                        <div class="absolute -inset-4 bg-brand/20 rounded-2xl transform rotate-3 z-0"></div>
+                        <div class="absolute -inset-4 bg-brand-light rounded-2xl transform -rotate-3 z-0"></div>
+                        
+                        <!-- Imagem -->
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEDrUCfvvqcN74_Whuo_7JZbbRbETXn0fyGJGlMVsmBjYFnVYdZizgnSiI3MIaPO0sMARm0NDnWf2hg7bByQG69PQkqZhehgi8p6Xbz46EENub07Bj6i7cbwK7TjVRrieBNHE6MtQIcvpU=w1200-h800-k-no"
+                            alt="Dra. Irene Justiniano no Consultório"
+                            class="relative z-10 w-full h-[500px] object-cover object-top rounded-2xl shadow-xl border-4 border-white"
+                            onerror="this.classList.add('error');">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora de IMC -->
+    <section class="py-20 bg-brand-light/40 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0 opacity-40 pointer-events-none">
+            <div
+                class="absolute -top-24 -right-24 w-96 h-96 bg-brand rounded-full mix-blend-multiply filter blur-3xl opacity-20">
+            </div>
+            <div
+                class="absolute -bottom-24 -left-24 w-72 h-72 bg-brand-dark rounded-full mix-blend-multiply filter blur-3xl opacity-20">
+            </div>
+        </div>
+
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div
+                class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] overflow-hidden border border-brand/10">
+                <div class="p-6 md:p-12">
+                    <div class="text-center mb-10">
+                        <span
+                            class="inline-block py-1 px-3 mb-3 rounded-full bg-brand/10 text-brand-dark font-semibold text-xs tracking-wider uppercase">
+                            Avaliação Rápida
+                        </span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Como está a sua saúde hoje?</h2>
+                        <p class="text-gray-600 text-lg">Calcule seu <strong class="text-brand-dark">Índice de Massa
+                                Corporal (IMC)</strong> e dê o primeiro passo para transformar sua rotina alimentar.</p>
+                    </div>
+
+                    <form id="imc-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="peso" class="block text-sm font-bold text-gray-700 mb-2">Seu Peso
+                                    (kg)</label>
+                                <div class="relative">
+                                    <input type="number" id="peso" step="0.1" placeholder="Ex: 70.5"
+                                        class="w-full pl-4 pr-12 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:ring-2 focus:ring-brand focus:border-brand outline-none transition-all"
+                                        required>
+                                    <span
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 font-medium text-sm">kg</span>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="altura" class="block text-sm font-bold text-gray-700 mb-2">Sua Altura
+                                    (m)</label>
+                                <div class="relative">
+                                    <input type="number" id="altura" step="0.01" placeholder="Ex: 1.70"
+                                        class="w-full pl-4 pr-12 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:ring-2 focus:ring-brand focus:border-brand outline-none transition-all"
+                                        required>
+                                    <span
+                                        class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 font-medium text-sm">m</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-brand hover:bg-brand-dark text-white font-bold py-4 rounded-xl transition-all shadow-md hover:shadow-xl text-lg flex justify-center items-center gap-2 group">
+                            Calcular meu resultado
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                                </path>
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div id="imc-result" class="hidden mt-8 pt-8 border-t border-gray-100 text-center">
+                        <span class="text-sm font-bold text-gray-400 uppercase tracking-widest">Seu Resultado</span>
+                        <div class="mt-2 flex items-baseline justify-center gap-2">
+                            <span id="imc-value" class="text-5xl md:text-6xl font-black text-gray-900 tracking-tighter">00.0</span>
+                            <span class="text-xl text-gray-400 font-bold">kg/m²</span>
+                        </div>
+                        <div id="imc-classification"
+                            class="mt-4 inline-block px-5 py-2 rounded-full text-sm font-bold shadow-sm">
+                            Classificação
+                        </div>
+
+                        <div class="mt-8 bg-gray-50 p-5 rounded-2xl border border-gray-100 text-left">
+                            <p class="text-gray-600 text-sm leading-relaxed flex items-start gap-3">
+                                <span class="text-brand text-xl shrink-0">💡</span>
+                                <span><strong>Atenção:</strong> O IMC é uma métrica geral de referência. Para um
+                                    emagrecimento efetivo e um cardápio inteligente, precisamos avaliar a sua
+                                    <strong>composição corporal</strong> presencialmente na consulta.</span>
+                            </p>
+                        </div>
+
+                        <a href="https://wa.me/5531984415354?text=Oi!%20Calculei%20meu%20IMC%20no%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20completa!"
+                            target="_blank"
+                            class="mt-6 inline-flex items-center justify-center gap-2 text-brand font-bold text-lg hover:text-brand-dark transition-colors group">
+                            Quero agendar minha avaliação
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos (Google Meu Negócio) -->
+    <section id="depoimentos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="flex justify-center items-center gap-2 mb-4">
+                    <span class="text-yellow-400 text-2xl">★★★★★</span>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900">O que os pacientes dizem</h2>
+                <p class="text-gray-500 mt-3 font-medium">Avaliação máxima no Google Meu Negócio.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] relative flex flex-col">
+                    <div class="text-yellow-400 text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-700 italic mb-6 leading-relaxed">"A Irene é uma profissional incrível, extremamente inteligente. Acolhedora, me ouviu atentamente, mostrou interesse pelo meu caso, minha história, explicou tudo muito bem, sem terrorismo nenhum, com um planejamento alimentar com comida de verdade, nada mirabolante ou inacessível. Indico MUITO!!!"</p>
+                    <div class="flex items-center gap-3 mt-auto">
+                        <div class="w-10 h-10 bg-brand-light rounded-full flex items-center justify-center text-brand font-bold shrink-0">
+                            S</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">ST FINANÇAS</h4>
+                            <span class="text-xs text-gray-500">Avaliação no Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] relative flex flex-col">
+                    <div class="text-yellow-400 text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-700 italic mb-6 leading-relaxed">"A Dra. Irene foi ótima! Com ela consegui atingir minhas metas de emagrecimento, sem restringir nada, comendo o que gosto, porém na dosagem certa."</p>
+                    <div class="flex items-center gap-3 mt-auto">
+                        <div class="w-10 h-10 bg-brand-light rounded-full flex items-center justify-center text-brand font-bold shrink-0">
+                            F</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Felipe Zeferino</h4>
+                            <span class="text-xs text-gray-500">Avaliação no Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] relative flex flex-col">
+                    <div class="text-yellow-400 text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-700 italic mb-6 leading-relaxed">"Excelente profissional e muito atenciosa, se atenta até nos mínimos detalhes pra consulta ser objetiva e bem explicativa gerando resultados!"</p>
+                    <div class="flex items-center gap-3 mt-auto">
+                        <div class="w-10 h-10 bg-brand-light rounded-full flex items-center justify-center text-brand font-bold shrink-0">
+                            L</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Larissa Rayane</h4>
+                            <span class="text-xs text-gray-500">Avaliação no Google</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização e Horários -->
+    <section id="localizacao" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+                <!-- Informações e Atendimentos -->
+                <div class="space-y-8">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Onde me encontrar</h2>
+                        <p class="text-lg text-gray-600 mb-6">Escolha o formato ideal para você. O acompanhamento mantém a mesma qualidade e nível de personalização em ambas as modalidades.</p>
+                        
+                        <div class="space-y-6 text-left inline-block md:block">
+                            <!-- Presencial -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-brand/10 text-brand rounded-full flex items-center justify-center shrink-0 shadow-sm border border-brand/20">
+                                    <span class="text-2xl">📍</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-lg">Atendimento Presencial</h4>
+                                    <p class="text-gray-600 mt-1">R. Álvares Maciel, 378 - sala 701<br> Santa Efigênia, Belo Horizonte - MG</p>
+                                </div>
+                            </div>
+
+                            <!-- Online -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-blue-50 text-blue-500 rounded-full flex items-center justify-center shrink-0 shadow-sm border border-blue-100">
+                                    <span class="text-2xl">🌍</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-lg">Atendimento On-line</h4>
+                                    <p class="text-gray-600 mt-1">Para qualquer lugar do mundo, com a mesma qualidade e atenção que você merece.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 mt-8">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center justify-center md:justify-start gap-2">
+                            <svg class="w-6 h-6 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Horário de Funcionamento
+                        </h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex justify-between border-b border-gray-200 pb-2"><span>Segunda a Sexta</span>
+                                <span class="font-medium">09:00–19:00</span></li>
+                            <li class="flex justify-between border-b border-gray-200 pb-2"><span>Sábado</span> <span
+                                    class="font-medium">09:00–13:00</span></li>
+                            <li class="flex justify-between text-gray-400"><span>Domingo</span> <span
+                                    class="font-medium">Fechado</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="flex justify-center md:justify-start">
+                        <a href="https://wa.me/5531984415354" target="_blank"
+                            class="inline-flex items-center gap-2 text-brand font-bold text-lg hover:text-brand-dark transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                            (31) 98441-5354
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mapa iframe -->
+                <div class="h-80 md:h-[600px] w-full rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+                    <iframe
+                        src="https://maps.google.com/maps?q=R.+%C3%81lvares+Maciel,+378+-+sala+701+-+Santa+Efig%C3%AAnia,+Belo+Horizonte+-+MG,+30150-250&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+        <img src="https://tracker-email-tau.vercel.app/api/imagem?t=Organico_site_NUTRI_Irene Justiniano_MG" width="1" height="1" style="display:none;" />
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-4">
+            <div class="text-center md:text-left">
+                <span class="text-xl font-bold text-white tracking-tight">Dra. Irene Justiniano</span>
+                <p class="text-gray-400 text-sm mt-1">PhD em Saúde e Nutrição | CRN 29962</p>
+            </div>
+
+            <div class="text-gray-400 text-sm text-center flex-1 md:text-center px-4">
+                &copy; 2026 Consultório Dra. Irene Justiniano. Todos os direitos reservados.
+            </div>
+
+            <!-- Instagram Link -->
+            <a href="https://www.instagram.com/irene_nutricionista/" target="_blank"
+                class="flex items-center gap-2 text-gray-400 hover:text-white transition-colors group">
+                <svg class="w-6 h-6 group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
+                <span class="font-medium tracking-wide">@irene_nutricionista</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante (Completamente Redondo) -->
+    <a href="https://wa.me/5531984415354?text=Olá! Estava navegando no seu site e gostaria de agendar uma consulta."
+        target="_blank"
+        class="fixed bottom-6 right-6 w-16 h-16 bg-[#25D366] hover:bg-[#1ebd5a] text-white flex items-center justify-center rounded-full shadow-[0_4px_14px_rgba(37,211,102,0.5)] hover:shadow-[0_6px_20px_rgba(37,211,102,0.6)] hover:-translate-y-1 transition-all duration-300 z-50 group"
+        aria-label="Fale comigo no WhatsApp">
+        <svg class="w-9 h-9" fill="currentColor" viewBox="0 0 24 24">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Lógica do Menu Mobile
+        const btnMenu = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconMenu = document.getElementById('mobile-menu-icon');
+        const linksMenu = document.querySelectorAll('.mobile-link');
+
+        btnMenu.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            
+            // Trocar ícone Hambúrguer para "X"
+            if (menu.classList.contains('hidden')) {
+                iconMenu.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            } else {
+                iconMenu.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+
+        // Fechar menu ao clicar em um link
+        linksMenu.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+                iconMenu.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            });
+        });
+
+        // Lógica da Calculadora de IMC
+        document.getElementById('imc-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const pesoInput = document.getElementById('peso').value.replace(',', '.');
+            const alturaInput = document.getElementById('altura').value.replace(',', '.');
+
+            const peso = parseFloat(pesoInput);
+            let altura = parseFloat(alturaInput);
+
+            // Corrige automaticamente se o paciente digitar em centímetros (ex: 170 ao invés de 1.70)
+            if (altura > 3) {
+                altura = altura / 100;
+            }
+
+            if (peso > 0 && altura > 0) {
+                const imc = peso / (altura * altura);
+                const imcValueEl = document.getElementById('imc-value');
+                const imcClassEl = document.getElementById('imc-classification');
+                const resultDiv = document.getElementById('imc-result');
+
+                imcValueEl.textContent = imc.toFixed(1);
+
+                let classificacao = '';
+                let colorClass = '';
+
+                // Classificação baseada nos padrões da OMS (Brasil)
+                if (imc < 18.5) {
+                    classificacao = 'Abaixo do peso ideal';
+                    colorClass = 'bg-yellow-100 text-yellow-800 border border-yellow-200';
+                } else if (imc >= 18.5 && imc < 24.9) {
+                    classificacao = 'Peso Saudável';
+                    colorClass = 'bg-green-100 text-green-800 border border-green-200';
+                } else if (imc >= 25 && imc < 29.9) {
+                    classificacao = 'Sobrepeso';
+                    colorClass = 'bg-orange-100 text-orange-800 border border-orange-200';
+                } else if (imc >= 30 && imc < 34.9) {
+                    classificacao = 'Obesidade Grau I';
+                    colorClass = 'bg-red-100 text-red-800 border border-red-200';
+                } else if (imc >= 35 && imc < 39.9) {
+                    classificacao = 'Obesidade Grau II';
+                    colorClass = 'bg-red-200 text-red-900 border border-red-300';
+                } else {
+                    classificacao = 'Obesidade Grau III';
+                    colorClass = 'bg-red-300 text-red-900 border border-red-400';
+                }
+
+                imcClassEl.textContent = classificacao;
+                imcClassEl.className = 'mt-4 inline-block px-5 py-2 rounded-full text-sm font-bold shadow-sm transition-all ' + colorClass;
+
+                // Mostrar resultado com animação suave
+                resultDiv.classList.remove('hidden');
+                resultDiv.style.opacity = 0;
+                resultDiv.style.transform = 'translateY(10px)';
+
+                setTimeout(() => {
+                    resultDiv.style.transition = 'all 0.5s ease-out';
+                    resultDiv.style.opacity = 1;
+                    resultDiv.style.transform = 'translateY(0)';
+                }, 10);
+            }
+        });
+    </script>
+</body>
+
+</html>
